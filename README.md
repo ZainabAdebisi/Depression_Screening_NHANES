@@ -120,7 +120,7 @@ All other charts (class balance, missing values, feature distributions) are in [
 - The best Optuna score is the best of 30 trials, so it is slightly optimistic.
 - Good performance on one dataset does **not** show that the model is ready for clinical use. Before any real use it would need validation on other populations and settings, recalibration, a re-chosen threshold, and an ethical review of its unequal false-alarm burden.
 
-## Summary in plain language
+## Summary
 
 We used a large US health survey with 5,372 adults who had answered a nine-question depression checklist (the PHQ-9). People who scored 10 or more were counted as "screening positive", about 1 in 10. We trained a computer model to spot them using only simple information such as age, income, sleep, weight, smoking and common illnesses. It never saw the depression questions.
 
