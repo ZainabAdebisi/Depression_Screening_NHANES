@@ -1,4 +1,3 @@
-# Versions printed by the notebook's version cell in the Colab run that produced the reported results.
 # Python 3.13 was used. google.colab is provided by Google Colab (it is not installed with pip).
 numpy==2.4.6
 pandas==2.2.3
