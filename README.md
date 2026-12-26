@@ -122,9 +122,9 @@ All other charts (class balance, missing values, feature distributions) are in [
 
 ## Summary
 
-We used a large US health survey with 5,372 adults who had answered a nine-question depression checklist (the PHQ-9). People who scored 10 or more were counted as "screening positive", about 1 in 10. We trained a computer model to spot them using only simple information such as age, income, sleep, weight, smoking and common illnesses. It never saw the depression questions.
+I used a large US health survey with 5,372 adults who had answered a nine-question depression checklist (the PHQ-9). People who scored 10 or more were counted as "screening positive", about 1 in 10. We trained a computer model to spot them using only simple information such as age, income, sleep, weight, smoking and common illnesses. It never saw the depression questions.
 
-We tested it once on 1,075 people it had never seen. Of the 102 who screened positive, it flagged 87 (about 85%) and missed 15. But only about 1 in 6 flagged people truly screened positive, so a flag means "look closer", not "has depression". If the model did not flag someone, they were very likely negative (about 97 in 100).
+I tested it once on 1,075 people it had never seen. Of the 102 who screened positive, it flagged 87 (about 85%) and missed 15. But only about 1 in 6 flagged people truly screened positive, so a flag means "look closer", not "has depression". If the model did not flag someone, they were very likely negative (about 97 in 100).
 
 Lower income, arthritis, smoking, short sleep, being female, higher BMI and physical inactivity mattered most. The model more often missed younger, better-off people and raised more false alarms for women, older adults and lower-income people. It could work as a first-step prompt to decide who should be asked the full questionnaire, but it is not a diagnosis and would need testing and adjusting in other places before any real use.
 
