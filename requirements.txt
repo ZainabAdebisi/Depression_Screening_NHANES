@@ -1,0 +1,12 @@
+# Versions printed by the notebook's version cell in the Colab run that produced the reported results.
+# Python 3.13 was used. google.colab is provided by Google Colab (it is not installed with pip).
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+optuna==5.1.0
+shap==0.54.1
+matplotlib==3.10.0
+seaborn==0.13.2
+# Only needed to open the notebook locally (not pinned):
+jupyterlab
